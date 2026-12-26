@@ -126,22 +126,22 @@ const Contact = () => {
       <div className="flexColumn">
         <div className="section-intro">
           <span className="section-kicker">Contact</span>
-          <motion.h1
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
             className="section-title"
           >
-            If you have a product idea or role in mind, let&apos;s talk.
-          </motion.h1>
+            Let&apos;s talk
+          </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
             className="section-copy"
           >
-            I&apos;m open to opportunities where thoughtful engineering and good interface work
-            both matter.
+            I&apos;m open to opportunities where thoughtful engineering and good interface work both
+            matter.
           </motion.p>
         </div>
 
@@ -153,30 +153,28 @@ const Contact = () => {
             className="glass-panel-strong flex flex-col justify-between p-6 sm:p-8"
           >
             <div>
-              <span className="pill">Best for project inquiries</span>
+              <span className="pill">Available for work</span>
               <h2 className="mt-6 text-3xl font-semibold tracking-[-0.04em] text-white">
-                Clear communication, practical execution, and strong product instincts.
+                Hiring a full-stack developer?
               </h2>
               <p className="mt-4 max-w-xl text-base leading-8 text-slate-300">
-                Whether you need a frontend refresh, a product-minded developer, or help turning a
-                rough concept into a polished build, I&apos;m interested.
+                Send me the role, what your team is building and how I can help. For a Barley
+                walkthrough, tell me a little about your restaurant.
               </p>
             </div>
             <div className="mt-8 space-y-4">
               <a
                 href="mailto:notdutra@gmail.com"
-                className="flex items-center gap-4 rounded-[24px] border border-white/10 bg-white/5 p-4 text-slate-200 transition hover:border-sky-300/24 hover:bg-white/10"
+                className="hover:border-sky-300/24 flex items-center gap-4 rounded-[24px] border border-white/10 bg-white/5 p-4 text-slate-200 transition hover:bg-white/10"
               >
-                <span className="flex h-12 w-12 items-center justify-center rounded-full border border-sky-300/18 bg-sky-300/10 text-sky-200">
+                <span className="border-sky-300/18 flex h-12 w-12 items-center justify-center rounded-full border bg-sky-300/10 text-sky-200">
                   <FiMail />
                 </span>
                 <span>
                   <span className="block text-xs uppercase tracking-[0.24em] text-slate-400">
                     Email
                   </span>
-                  <span className="block text-sm font-medium sm:text-base">
-                    notdutra@gmail.com
-                  </span>
+                  <span className="block text-sm font-medium sm:text-base">notdutra@gmail.com</span>
                 </span>
               </a>
               <div className="flex gap-4">
@@ -184,7 +182,7 @@ const Contact = () => {
                   href="https://github.com/Notdutra"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition hover:border-sky-300/24 hover:bg-white/10 hover:text-white"
+                  className="hover:border-sky-300/24 flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition hover:bg-white/10 hover:text-white"
                   aria-label="GitHub"
                 >
                   <FiGithub />
@@ -193,7 +191,7 @@ const Contact = () => {
                   href="https://linkedin.com/in/arthursdutra/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition hover:border-sky-300/24 hover:bg-white/10 hover:text-white"
+                  className="hover:border-sky-300/24 flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition hover:bg-white/10 hover:text-white"
                   aria-label="LinkedIn"
                 >
                   <FiLinkedin />

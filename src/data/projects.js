@@ -54,7 +54,7 @@ export const projects = [
     title: 'List Diff',
     description: 'Compare two lists by count, content, order, and likely differences or typos.',
     technologies: ['React', 'TypeScript', 'Vite', 'CSS'],
-    github: 'https://github.com/Notdutra/ListDiff',
+    github: '',
     liveUrl: 'https://listdiff.notdutra.dev/',
     category: 'Web',
     image: '/images/projects/listdiff.png',
