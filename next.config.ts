@@ -9,6 +9,17 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   trailingSlash: true,
 
+  // Preserve old bookmarks after retiring the standalone section pages.
+  async redirects() {
+    return [
+      { source: '/Home/', destination: '/', permanent: true },
+      { source: '/About/', destination: '/#about', permanent: true },
+      { source: '/Skills/', destination: '/#skills', permanent: true },
+      { source: '/Projects/', destination: '/#projects', permanent: true },
+      { source: '/Contact/', destination: '/#contact', permanent: true },
+    ];
+  },
+
   // Image optimizations
   images: {
     remotePatterns: [

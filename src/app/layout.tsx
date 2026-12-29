@@ -4,12 +4,13 @@ import '../styles/global.css';
 import './portfolio.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://www.notdutra.dev'),
   title: {
-    default: 'Arthur Schossler Dutra | Software Developer',
-    template: '%s | Arthur Schossler Dutra – Software Developer',
+    default: 'Arthur Schossler Dutra | Full-Stack Developer & Barley Founder',
+    template: '%s | Arthur Dutra',
   },
   description:
-    'Arthur Dutra, full-stack developer building Barley for restaurant teams. Explore my work with TypeScript, React, PostgreSQL and Java.',
+    'Full-stack developer in Alberta, Canada. Explore how I built Barley for restaurant teams, my past work at Panvel and Dell, and my résumé.',
   keywords: [
     'Arthur Dutra',
     'Software Developer',
@@ -35,18 +36,19 @@ export const metadata: Metadata = {
   },
   manifest: '/manifest.json',
   openGraph: {
-    title: 'Arthur Dutra | Software Developer',
+    title: 'Arthur Dutra | Full-Stack Developer & Barley Founder',
     description:
-      'Arthur Dutra, full-stack developer building Barley for restaurant teams. Explore my work with TypeScript, React, PostgreSQL and Java.',
+      'Full-stack developer in Alberta, Canada. Explore how I built Barley for restaurant teams, my past work at Panvel and Dell, and my résumé.',
     type: 'website',
-    url: 'https://notdutra.dev',
+    url: '/',
+    images: ['/images/profile.webp'],
     siteName: 'Arthur Dutra Portfolio',
   },
   twitter: {
     card: 'summary',
-    title: 'Arthur Dutra | Software Developer',
+    title: 'Arthur Dutra | Full-Stack Developer & Barley Founder',
     description:
-      'Arthur Dutra, full-stack developer building Barley for restaurant teams. Explore my work with TypeScript, React, PostgreSQL and Java.',
+      'Full-stack developer in Alberta, Canada. Explore how I built Barley for restaurant teams, my past work at Panvel and Dell, and my résumé.',
   },
 };
 

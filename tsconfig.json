@@ -22,7 +22,6 @@
     "paths": {
       "@/*": ["./src/*"],
       "@/components/*": ["./src/components/*"],
-      "@/pages/*": ["./src/pages/*"],
       "@/data/*": ["./src/data/*"],
       "@/styles/*": ["./src/styles/*"]
     },
