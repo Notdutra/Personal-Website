@@ -173,6 +173,7 @@
   letter-spacing: -0.04em;
   color: #17191d;
 }
+.rows a:focus-visible strong,
 .rows a:hover strong,
 .rows svg {
   color: #374ee5;
@@ -243,6 +244,13 @@
   }
   .rows strong {
     grid-column: 1/-1;
+  }
+  .more-work strong {
+    grid-column: 1;
+  }
+  .more-work svg {
+    grid-area: 1 / 2;
+    align-self: center;
   }
   .rows time {
     grid-row: 2;

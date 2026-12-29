@@ -11,6 +11,7 @@ import {
 } from 'react-icons/fi';
 import Contact from '../components/Contact';
 import Header from '../components/Header';
+import { projects } from '../data/projects';
 
 export const metadata: Metadata = { alternates: { canonical: '/' } };
 
@@ -93,16 +94,15 @@ export default function HomePage() {
           />
         </a>
       </article>
-      <div className="rows">
+      <div className="rows more-work" id="more-work">
         <h2>More work</h2>
-        <a href="https://listdiff.notdutra.dev/">
-          <strong>List Diff</strong>Compare two lists to find missing, moved or mistyped entries.
-          <FiArrowUpRight />
-        </a>
-        <a href="https://pomodori.notdutra.dev/">
-          <strong>Pomodori</strong>Customize focus sessions, breaks and sound alerts.
-          <FiArrowUpRight />
-        </a>
+        {projects.map(({ id, title, description, liveUrl }) => (
+          <a key={id} href={liveUrl}>
+            <strong>{title}</strong>
+            {description}
+            <FiArrowUpRight aria-hidden="true" />
+          </a>
+        ))}
       </div>
       <div className="rows" id="about">
         <h2>Experience</h2>
