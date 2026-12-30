@@ -77,9 +77,9 @@ export default function HomePage() {
               <a href="https://usebarley.app/signup">
                 Start free trial <FiArrowUpRight />
               </a>
-              <a href="https://usebarley.app/features/checklists">
-                Try the demo <FiArrowUpRight />
-              </a>
+              <Link href="/barley/#recipes">
+                Try the demos <FiArrowRight />
+              </Link>
             </div>
           </div>
         </div>
@@ -107,8 +107,8 @@ export default function HomePage() {
       <div className="rows" id="about">
         <h2>Experience</h2>
         <div>
-          <strong>Barley</strong>I built the scheduling, inventory and checklist tools, along with
-          restaurant accounts and subscription billing.
+          <strong>Barley</strong>I built recipe search, inventory counts, recurring checklists and
+          tip-outs, along with restaurant accounts and subscription billing.
           <time>Aug 2025 – Present</time>
         </div>
         <div>
