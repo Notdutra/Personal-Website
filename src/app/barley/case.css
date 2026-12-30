@@ -20,6 +20,20 @@
   letter-spacing: -0.052em;
   text-wrap: balance;
 }
+.study kbd {
+  white-space: nowrap;
+  display: inline-block;
+  vertical-align: 0.06em;
+  padding: 0.04em 0.36em;
+  font-size: 0.83em;
+  font-weight: 550;
+  line-height: 1.35;
+  color: #332b22;
+  background: #fff;
+  border: 1px solid #cdc6bc;
+  border-bottom-width: 2px;
+  border-radius: 5px;
+}
 .study p + p {
   margin-top: 18px;
 }

@@ -65,8 +65,8 @@ export default function HomePage() {
             Barley
           </h2>
           <p>
-            I built Barley while working behind the bar. For several months, my coworkers used it to
-            handle tip-outs and keep track of daily and weekly tasks.
+            I built Barley while working behind the bar. For several months, we used it to look up
+            recipes, count bottles, handle tip-outs and keep track of opening and closing tasks.
           </p>
           <p className="stack">Next.js · TypeScript · PostgreSQL · Stripe</p>
           <div className="actions">

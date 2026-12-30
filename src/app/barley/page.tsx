@@ -8,7 +8,7 @@ import './case.css';
 
 const title = 'Building Barley solo';
 const description =
-  'I built a restaurant app while working behind the bar. See how we handled tip-outs on a phone and try a shift swap that could double-book a coworker.';
+  'How I built a restaurant app while working behind the bar, from finding a lime margarita on an iPad to fixing a shift swap that could double-book a coworker.';
 
 export const metadata: Metadata = {
   title,
@@ -43,18 +43,20 @@ export default function BarleyCaseStudy() {
             Building Barley solo<span>.</span>
           </h1>
           <p>
-            My stepdad, Ricardo, manages the restaurant where I bartend. At the end of the night, a
-            server would read numbers off a long receipt while Ricardo typed them into the computer.
-            Then the next server would come over.
+            Our bar recipes used to live in a PDF on an iPad. When I searched for “lime” to make a
+            lime margarita, Apple Books found every mention of lime juice, lime syrup and lime
+            wedges along the way.
           </p>
           <p>
-            I built a way for servers to do their own tip-outs on their phones. It’s part of{' '}
-            <a href="https://usebarley.app/">Barley</a>, the restaurant app I develop on my own. Our
-            team used it for several months.
+            I looked up almost every drink I made, so that got old fast. In{' '}
+            <a href="https://usebarley.app/">Barley</a>, I made it easy to search by name and switch
+            to ingredients when I wanted to. I could type <kbd>lime m</kbd> and press{' '}
+            <kbd>Space</kbd> to finish “Margarita.”
           </p>
           <p>
-            A tip-out used to take two people. A shift swap actually needs three. That’s where I ran
-            into a scheduling bug.
+            I’m Barley’s only developer. For several months, my coworkers and I used it at the
+            restaurant where I work behind the bar. Here’s one bug I missed when I built the
+            scheduling tool.
           </p>
         </div>
         <ShiftSwap />
@@ -74,12 +76,12 @@ export default function BarleyCaseStudy() {
         </div>
       </dl>
       <section className="chapter">
-        <h2>What I missed in the first version</h2>
+        <h2>Two shifts, one person</h2>
         <div>
           <p>
-            I checked whether Sam was free when Alex asked for cover. But Sam could pick up a patio
-            shift before the manager got around to approving the swap. My code would have put Sam on
-            the patio and behind the bar at the same time.
+            In my first version I checked whether Sam was free when Alex asked for cover. But Sam
+            could pick up a patio shift before the manager got around to approving the swap. My code
+            would have put Sam on the patio and behind the bar at the same time.
           </p>
           <p>
             I kept the early check because it helps Alex decide who to ask. I added a second one in
@@ -107,21 +109,42 @@ export default function BarleyCaseStudy() {
         </div>
       </section>
       <section className="chapter">
+        <h2>Counting 9.8 bottles</h2>
+        <div>
+          <p>
+            On a busy night I’d put the empties in a bucket and count them later. I didn’t want to
+            scroll through Excel on my phone to find each bottle, so I built a{' '}
+            <a href="https://usebarley.app/features/inventory">barcode scanner</a> into Barley.
+          </p>
+          <p>
+            Nine unopened bottles and one that’s about 80% full count as 9.8. I put separate buttons
+            for whole bottles and tenths on the screen that opens when I scan a label. That way I
+            can take four bottles or four tenths off the count without opening a keyboard.
+          </p>
+          <p>
+            The restaurant still needed the spreadsheet. I added an export so I could paste the
+            counts back into Excel when I was done.
+          </p>
+        </div>
+      </section>
+      <section className="chapter">
         <h2>One number at a time</h2>
         <div>
           <p>
-            I’d ask Ricardo to show me how he did a job in Excel, build a version for his phone and
-            ask him to try it. If I had to stand beside him explaining where to tap, I wasn’t done.
+            My stepdad, Ricardo, manages the restaurant. I’d ask him to show me how he did a job in
+            Excel, build a version for his phone and ask him to try it. If I had to stand beside him
+            explaining where to tap, I wasn’t done.
           </p>
           <p>
-            For <a href="https://usebarley.app/features/tip-outs">tip-outs</a>, the part worth
-            keeping was the math. The restaurant already had a way of splitting tips. What the
-            server had in front of them was a receipt.
+            Take <a href="https://usebarley.app/features/tip-outs">tip-outs</a>. At the end of the
+            night, a server would read numbers off a long receipt while Ricardo typed them into the
+            computer. Then the next server would come over.
           </p>
           <p>
-            So the phone asks for one number at a time. It says “Net sales,” you find “Net sales” on
-            the receipt and type it in. Barley applies the restaurant’s formula, and the manager can
-            review everyone’s numbers together.
+            I built the phone version around the receipt. The screen asks for “Net sales,” the
+            server finds “Net sales” on the printout and enters that number. Barley walks them
+            through the rest, applies the restaurant’s formula and gives the manager everyone’s
+            numbers in one place.
           </p>
         </div>
       </section>
@@ -129,13 +152,13 @@ export default function BarleyCaseStudy() {
         <h2>Remembering to clean the grills</h2>
         <div>
           <p>
-            Cleaning the grills was the kind of job someone would mention a week ahead. Whether it
-            got done depended on somebody remembering to bring it up again.
+            Some jobs never made it into a spreadsheet. Someone would mention that the grills needed
+            cleaning next week, and then somebody had to remember to bring it up again.
           </p>
           <p>
-            I made those jobs repeat on a schedule. During the months we used Barley, the team could
-            see what was due that day, including the weekly and monthly jobs that were easy to
-            forget. It also gave people learning a new shift a list to work from.
+            I built recurring checklists so weekly and monthly jobs showed up alongside the usual
+            opening and closing tasks on the day they were due. When we used Barley, people learning
+            a shift could see what needed doing without waiting for a reminder.
           </p>
         </div>
       </section>
