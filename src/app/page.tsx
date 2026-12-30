@@ -59,14 +59,14 @@ export default function HomePage() {
       </div>
       <article id="projects">
         <div>
-          <small>Featured project · Founder & developer</small>
+          <small>Featured project · Solo developer</small>
           <h2>
             <Image src="/images/barley-icon.png" width={46} height={46} alt="" />
             Barley
           </h2>
           <p>
-            Restaurant managers can assign opening tasks, spot low stock and see what’s left for the
-            next shift. Staff check off work on their phones.
+            I built Barley while working behind the bar. For several months, my coworkers used it to
+            handle tip-outs and keep track of daily and weekly tasks.
           </p>
           <p className="stack">Next.js · TypeScript · PostgreSQL · Stripe</p>
           <div className="actions">
@@ -87,8 +87,8 @@ export default function HomePage() {
           <Image
             src="/images/projects/barley.png"
             alt="Try Barley’s interactive opening checklist demo"
-            width={1214}
-            height={740}
+            width={1216}
+            height={742}
             sizes="(max-width:720px) 90vw, 540px"
             unoptimized
           />
@@ -107,7 +107,7 @@ export default function HomePage() {
       <div className="rows" id="about">
         <h2>Experience</h2>
         <div>
-          <strong>Barley</strong>As founder and full-stack developer, I built the shift checklists,
+          <strong>Barley</strong>I built the scheduling, inventory and checklist tools, along with
           restaurant accounts and subscription billing.
           <time>Aug 2025 – Present</time>
         </div>

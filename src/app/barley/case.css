@@ -1,10 +1,10 @@
 .study-intro,
 .study-end {
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
   gap: 6%;
   align-items: center;
-  padding: 72px 0;
+  padding: 56px 0;
 }
 .study small {
   display: flex;
@@ -15,7 +15,7 @@
   border-radius: 9px;
 }
 .portfolio.study h1 {
-  font-size: clamp(54px, 5.6vw, 84px);
+  font-size: clamp(50px, 5.6vw, 78px);
   line-height: 1.02;
   letter-spacing: -0.052em;
   text-wrap: balance;
@@ -23,75 +23,11 @@
 .study p + p {
   margin-top: 18px;
 }
-.business-day,
 .study-end {
   background: #fff1d5;
   border-radius: 26px;
   padding: clamp(22px, 3.4vw, 44px);
   color: #382812;
-}
-.business-day figcaption,
-.facts dt {
-  font-weight: 620;
-  font-size: 14px;
-  color: #83520b;
-}
-.result {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  margin: 30px 0;
-  font-size: 14px;
-}
-.result b {
-  display: block;
-  font-size: clamp(25px, 2.9vw, 42px);
-  letter-spacing: -0.06em;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.15;
-  margin-top: 6px;
-}
-.business-day label,
-.ticks {
-  font-size: 14px;
-}
-.business-day input {
-  display: block;
-  width: 100%;
-  height: 44px;
-  accent-color: #965605;
-  cursor: pointer;
-}
-.ticks {
-  position: relative;
-  display: flex;
-  justify-content: space-between;
-}
-.business-day .ticks span {
-  color: #664318;
-}
-.ticks span:nth-child(2) {
-  position: absolute;
-  left: 66.667%;
-  transform: translateX(-50%);
-  font-weight: 700;
-}
-.examples {
-  margin-top: 28px;
-  display: flex;
-  gap: 10px;
-}
-.examples button {
-  padding: 10px 12px;
-  font-size: 15px;
-  border-radius: 10px;
-  border: 1px solid #c9b18b;
-  font-weight: 600;
-}
-.examples button[aria-pressed='true'] {
-  background: #382812;
-  color: white;
-  border-color: #382812;
 }
 .facts {
   display: flex;
@@ -103,6 +39,8 @@
   padding: 26px 0;
 }
 .facts dt {
+  font-weight: 620;
+  font-size: 14px;
   color: #525761;
   margin-bottom: 4px;
 }
@@ -111,6 +49,7 @@
 }
 .chapter {
   display: grid;
+  align-items: start;
   grid-template-columns: 1fr 2fr;
   gap: 8%;
   padding: 56px 0;
@@ -179,16 +118,211 @@
     font-size: 11px;
     letter-spacing: 0.08em;
   }
-  .study .result b {
-    font-size: clamp(24px, 6vw, 38px);
-  }
-  .study .result {
-    margin: 22px 0;
-  }
-  .examples button {
-    font-size: 14px;
-  }
   .flow {
     gap: 14px;
+  }
+}
+
+/* The schedule is a local simulation, separate from the product preview below. */
+.swap {
+  display: block;
+  scroll-margin-top: 22px;
+  min-width: 0;
+  background: #fff1d5;
+  color: #36240d;
+  border-radius: 26px;
+  padding: 0 16px 16px;
+  font-size: 15px;
+  letter-spacing: -0.012em;
+}
+.swap-banner,
+.swap-banner button,
+.swap-note {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.swap-banner {
+  color: #7b4809;
+  font-weight: 650;
+  padding: 4px 10px;
+  font-size: 14px;
+}
+.swap-banner button {
+  margin-left: auto;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.swap-banner button:hover {
+  text-decoration: underline;
+}
+.swap-body {
+  background: #fffefa;
+  border: 1px solid #eeddbc;
+  border-radius: 16px;
+  padding: clamp(16px, 2vw, 28px);
+  box-shadow: 0 9px 24px #8052150c;
+}
+.swap h2 {
+  font-size: clamp(26px, 2.4vw, 32px);
+  margin: 0 0 10px;
+}
+.swap p {
+  color: #5c5147;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: -0.012em;
+}
+.swap fieldset {
+  min-width: 0;
+  margin-top: 18px;
+}
+.swap legend {
+  font-size: 14px;
+  font-weight: 630;
+  margin-bottom: 7px;
+}
+.swap-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+.swap-options button,
+.swap-action {
+  border-radius: 10px;
+  min-height: 44px;
+  background: #fff;
+  border: 1px solid #d7d1c9;
+  font-weight: 560;
+  font-size: 14px;
+}
+.swap-options button:hover {
+  background: #fff6e9;
+}
+.swap-options button[aria-pressed='true'] {
+  border-color: #ab5809;
+  box-shadow: inset 0 0 0 1px #ab5809;
+  background: #ffeed4;
+  color: #733402;
+}
+.swap-grid {
+  margin: 22px 0 18px;
+  position: relative;
+}
+.swap-time {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 7px;
+  font-size: 12px;
+  font-weight: 520;
+}
+.swap-time span {
+  color: #685d4e;
+}
+.swap-track {
+  position: relative;
+  height: 35px;
+  background: repeating-linear-gradient(to right, #e4ded3 0 1px, transparent 1px 12.5%), #f6f3ed;
+  border-radius: 6px;
+}
+.swap-track + .swap-track {
+  margin-top: 5px;
+}
+.swap-bar,
+.swap-patio,
+.swap-free {
+  position: absolute;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 650;
+  border-radius: 6px;
+}
+.swap-bar {
+  background: #ffcf8e;
+  color: #663000;
+}
+.swap-patio {
+  background: #c1e5de;
+  color: #174c40;
+}
+.swap-free {
+  width: 100%;
+  color: #665d52;
+  font-weight: 500;
+}
+.swap-clash {
+  position: absolute;
+  bottom: -2px;
+  height: 79px;
+  border-block: 3px solid #a23210;
+  border-radius: 3px;
+  background: repeating-linear-gradient(135deg, #982a0d17 0 4px, transparent 4px 9px);
+  pointer-events: none;
+}
+.swap-action {
+  background: #271e15;
+  color: white;
+  width: 100%;
+  border: none;
+  font-size: 15px;
+  padding: 10px 6px;
+}
+.swap-action:hover {
+  background: #604019;
+}
+.swap-note {
+  align-items: flex-start;
+  margin-top: 14px;
+  min-height: 4.5em;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #615749;
+}
+.swap-note svg {
+  margin-top: 2px;
+  flex: 0 0 17px;
+  height: 17px;
+}
+.swap-note.is-approved {
+  color: #07624b;
+}
+.swap-note.is-blocked {
+  color: #9d330d;
+}
+@media (max-width: 850px) {
+  .study-intro .swap {
+    width: 100%;
+    max-width: 560px;
+    justify-self: center;
+  }
+  .study-intro .swap p {
+    max-width: none;
+  }
+}
+@media (max-width: 480px) {
+  .swap {
+    padding: 0 8px 8px;
+    border-radius: 20px;
+  }
+  .swap-banner {
+    font-size: 13px;
+    padding: 1px 8px;
+  }
+  .swap-options button,
+  .swap-banner button {
+    font-size: 13px;
+  }
+  .swap-time {
+    font-size: 11px;
+  }
+  .swap-track > div {
+    font-size: 12px;
+  }
+  .swap-body {
+    padding: 16px 13px 12px;
   }
 }
